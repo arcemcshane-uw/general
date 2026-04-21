@@ -1,3 +1,3 @@
 # general
 
-To join the organization, create a new issue in the 'Request to Join' template and input GitHub username
+To join the organization, create a new issue, select 'Request to Join Organization' and input GitHub username
