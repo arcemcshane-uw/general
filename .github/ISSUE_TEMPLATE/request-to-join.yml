@@ -1,0 +1,17 @@
+name: Request to Join Organization
+description: Use this form to request an invite to our GitHub organization.
+title: "[Join Request]: @your-username"
+labels: ["invite-pending"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for your interest in joining! Please provide your details below.
+  - type: input
+    id: github-username
+    attributes:
+      label: GitHub Username
+      description: Enter your exact GitHub username.
+      placeholder: e.g. octocat
+    validations:
+      required: true
